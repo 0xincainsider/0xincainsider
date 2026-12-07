@@ -29,6 +29,7 @@ Based in **Peru (UTC-5)**. Open to **remote LatAm** and nearshore opportunities.
 | **[2FA Bypass Labs](https://github.com/0xincainsider/2fa-bypass-labs)** | 16 hands-on 2FA and authentication bypass labs with Docker and Burp Suite. |
 | **[HackBar](https://addons.mozilla.org/en-US/firefox/addon/0xhaise-hackbar/)** | Firefox extension for manipulating HTTP requests during web security testing. |
 | **[SwiftWitness](https://github.com/0xincainsider/SwiftWitness)** | Concurrent headless-browser screenshot CLI for recon reports (Rust). |
+| **[Web Pentest Methodology](https://github.com/0xincainsider/web-pentest-methodology)** | Checklists, report templates, and recon workflow for authorized tests. |
 | **[dorktool](https://0xincainsider.github.io/dorktool/)** | Google dork generator for authorized reconnaissance. |
 | **[DOM Dojo](https://0xincainsider.github.io/DOM-Dojo/)** | Hands-on DOM-based XSS lab. |
 | **[CSRF PoC Generator](https://0xincainsider.github.io/CSRF-POC-GENERATOR/)** | CSRF proof-of-concept generator for authorized testing. |
